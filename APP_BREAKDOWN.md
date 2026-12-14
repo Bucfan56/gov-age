@@ -62,6 +62,17 @@ The caveat box in the money section is load-bearing — do not remove or soften 
 
 ## Changelog
 
+### 2026-12-13: Past lobbying on four cards
+
+Tyler's go: form note_9478 ("Yes: add it live, and bring me who they lobbied for").
+
+- **James Pericola, Michael Whatley, David Rouzer and Doris Matsui now show that they were registered federal lobbyists:** a tag on the front of the card, a line on the back, and every client in the full profile with its years, topics and a link to the filing. It comes from the federal lobbying registry, lda.gov (`buddy/research/lobbying.py pull`, no AI cost).
+- **Shown only, no points.** The four card files match the build before them apart from this, so no score or top pick moved.
+- **Same person, checked by hand:** the filings name the same past government jobs, or the same clients follow the person from firm to firm. A name match alone isn't used. Clients with only "no activity" filings are left out, and fees aren't shown, because they went to the firm.
+- The foreign meter's "nothing found" text now names any foreign lobbying clients, since the meter doesn't count them. Whether it should is Tyler's call.
+- Only these four were looked up. Other candidates may have lobbied too.
+- `build_florida.py` no longer sends an email address when it fetches photos.
+
 ### 2026-11-06 (later): Money over the years on each federal candidate's card
 
 Tyler's go: forms note_9459 and note_9460.

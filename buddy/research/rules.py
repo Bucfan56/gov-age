@@ -155,6 +155,14 @@ def history(card, inputs, file_name):
         card["money_history"] = h
 
 
+def lobbying(card, inputs, file_name):
+    """Past work as a registered federal lobbyist (buddy/research/lobbying.py). Shown only, no points: the owner's call, forms note_9463 and note_9478."""
+    f = inputs / "lobbying.json"
+    h = json.loads(f.read_text(encoding="utf-8")).get(file_name) if f.exists() else None
+    if h:
+        card["lobbying"] = h
+
+
 def score_foreign(card):
     return (card.get("score") or {}).get("foreign")
 

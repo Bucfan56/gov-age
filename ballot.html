@@ -570,7 +570,7 @@ function tradeWhy(r, key) {
       [[base, o].some(c => m(c).local_label) ? "Money from Sarasota–Manatee" : "Money from the area", c => P(`<b>${pct(m(c).local_pct)}</b>`)],
       ["Money from out of state", c => P(`<b>${pct(m(c).out_pct)}</b>`)]];
   } else if (key === "foreign") {
-    topics = [["What lowers it", c => c.score.foreign && c.score.foreign.reasons.length ? L(c.score.foreign.reasons.map(x => `<li>−${x.pts}: ${esc(x.text)}${lnk(x.url)}</li>`)) : none("Nothing found: no foreign PAC money, foreign-government ties or foreign business.")]];
+    topics = [["What lowers it", c => c.score.foreign && c.score.foreign.reasons.length ? L(c.score.foreign.reasons.map(x => `<li>−${x.pts}: ${esc(x.text)}${lnk(x.url)}</li>`)) : none(esc(foreignNone(c, "Nothing found: no foreign PAC money, foreign-government ties or foreign business.")))]];
   } else if (key === "indep") {
     topics = [["Rating", c => c.score.indep ? P(esc(c.score.indep.label) + ".") : none(esc(c.score.why || "No campaign-money data found."))],
       ["What it's based on", c => c.score.indep && c.score.indep.parts.length ? L(c.score.indep.parts.map(x => `<li>${esc(x)}</li>`)) : none("—")]];
@@ -863,11 +863,11 @@ function card(r, c, i) {
       <div class="stripe"></div>
       <div class="stats">${stat("🏠", "Local", s.local)}${stat("🗽", "Country", s.foreign)}${stat("💵", "Independent", s.indep)}${stat("🌾", "Land", s.land)}${stat("🎯", "Priorities", c.prio)}${stat("🎓", "Qualified", c.qual)}</div>
       ${s.overall == null ? `<div class="blurb2">${esc(s.why)}</div>` : `<div class="blurb2">${esc(firstSentence(c.bio || "", 140).replace(/;$/, "."))}</div>`}
-      <div class="facts">${s.indep == null && s.overall != null ? `<span class="fact warn" title="Too little campaign money to rate the money meters">◔ Partly rated: no money data</span>` : ""}${votes ? `<span class="fact">🗳️ ${votes} votes</span>` : ""}${f.length ? `<span class="fact warn">⚠ ${f.length} on record</span>` : ""}${news ? `<span class="fact">💬 ${news} money news</span>` : ""}${srcHits(c) ? `<span class="fact src">📣 ${srcHits(c)} in your sources</span>` : ""}${rec && !votes ? `<span class="fact">📋 ${rec} record</span>` : ""}</div>
+      <div class="facts">${s.indep == null && s.overall != null ? `<span class="fact warn" title="Too little campaign money to rate the money meters">◔ Partly rated: no money data</span>` : ""}${c.lobbying ? `<span class="fact" title="Was a registered federal lobbyist. No effect on the score.">🤝 Lobbyist ${span(c.lobbying.from, c.lobbying.to)}</span>` : ""}${votes ? `<span class="fact">🗳️ ${votes} votes</span>` : ""}${f.length ? `<span class="fact warn">⚠ ${f.length} on record</span>` : ""}${news ? `<span class="fact">💬 ${news} money news</span>` : ""}${srcHits(c) ? `<span class="fact src">📣 ${srcHits(c)} in your sources</span>` : ""}${rec && !votes ? `<span class="fact">📋 ${rec} record</span>` : ""}</div>
       <div class="cfoot"><span>Tap to flip ↻</span>${c.photo ? `<span>Photo: ${esc(c.photo.credit)}</span>` : ""}</div>
     </div></div>`;
   const top = (m.top || [])[0];
-  const fr = s.foreign.reasons.length ? s.foreign.reasons.slice(0, 2).map(x => `−${x.pts} · ${esc(x.text)}`).join("<br>") : esc(s.foreign.note || "No foreign-connected money or ties found.");
+  const fr = s.foreign.reasons.length ? s.foreign.reasons.slice(0, 2).map(x => `−${x.pts} · ${esc(x.text)}`).join("<br>") : esc(foreignNone(c, "No foreign-connected money or ties found."));
   const planks = c.prio && c.prio.planks ? Object.entries(c.prio.planks).slice(0, 2) : [];
   const back = `
     <div class="face back"><div class="inner">
@@ -877,6 +877,7 @@ function card(r, c, i) {
       <div class="bbody">
         <div class="bsec"><h5>💵 The money</h5><div class="kv3"><div><b>${usd(m.raised)}</b><span>raised</span></div><div><b>${s.local && s.local.v != null ? s.local.v + "%" : "—"}</b><span>from home</span></div><div><b>${m.land_pct != null ? Math.round(m.land_pct) + "%" : "—"}</b><span>land & dev.</span></div></div>
           ${top ? `<p style="margin-top:4px">Top giver: <b>${esc(top[0])}</b> ${usd(top[1])}</p>` : ""}${m.committee && m.committee.total ? `<p>➕ ${usd(m.committee.total)} more in a committee they control</p>` : ""}</div>
+        ${c.lobbying ? `<div class="bsec"><h5>🤝 Was a lobbyist, ${span(c.lobbying.from, c.lobbying.to)}</h5><p>For ${esc(lobbyTop(c.lobbying).map(x => x.n).join(", "))}${c.lobbying.clients.length > 4 ? ` <b>+ ${c.lobbying.clients.length - 4} more</b>` : ""}</p></div>` : ""}
         ${c.roots ? `<div class="bsec"><h5>🌴 Roots ${c.roots.v}</h5><p>${esc(c.roots.summary)}</p></div>` : ""}
         ${c.qual && c.qual.background ? `<div class="bsec"><h5>🎓 Background</h5><p>${esc(c.qual.background)}</p></div>` : ""}
         ${(c.land_positions || []).some(x => x.stance < 0) ? `<div class="bsec"><h5>🌾 On land</h5><p>${esc(firstSentence(c.land_positions.find(x => x.stance < 0).quote_or_summary || "", 120))}</p></div>` : ""}
@@ -1030,13 +1031,25 @@ function moneyHistory(h) {
   return `<details open><summary>📅 Money over the years</summary><p class="mini" style="margin:2px 0 6px">${lead}</p>${rows}<p class="mini muted" style="margin-top:8px">Federal races only, as filed with the FEC, and it can include transfers between their own committees. This view doesn't change the score, which counts AIPAC's PAC gifts and super PAC spending since they began in 2021-22, and money passed through that PAC only from 2025-26.${link("https://www.fec.gov/data/candidate/" + h.ids[h.ids.length - 1] + "/")}</p></details>`;
 }
 
+// What the foreign meter says when nothing lowered it. A foreign client from a lobbying past is named, since the meter doesn't count it.
+const foreignNone = (c, plain) => { const x = ((c.lobbying || {}).clients || []).filter(y => y.x).map(y => y.n.split(",")[0]);
+  return x.length ? `No foreign money found. Past lobbying clients include ${x.join(" and ")}, which isn't counted here.${c.score.foreign.note ? " " + c.score.foreign.note : ""}` : c.score.foreign.note || plain; };
+// Past work as a registered federal lobbyist. Shown only: it never moves a score.
+const span = (a, b) => a === b ? String(a) : `${a}-${a < 2000 && b >= 2000 ? b : String(b).slice(2)}`;
+const lobbyTop = h => { const f = h.clients.filter(x => x.x).slice(0, 2); return f.concat(h.clients.filter(x => !x.x)).slice(0, 4); };
+function lobbying(h) {
+  if (!h) return "";
+  const n = h.clients.length;
+  return `<details open><summary>🤝 Past lobbying (${n} client${n === 1 ? "" : "s"})</summary><p class="mini" style="margin:2px 0 6px">Named as a lobbyist in federal filings from ${h.from} to ${h.to}, at ${esc(h.firms.join(", ").replace(/, ([^,]*)$/, " and $1"))}. <b>This doesn't change the score.</b></p><ul class="vl">${h.clients.map(x => `<li><b>${esc(x.n)}</b> · ${span(x.y[0], x.y[1])}${x.x ? ` · ${esc(x.x)}` : ""}<div class="mini muted">${esc(x.i.join(", "))}${link(x.u, "filing")}</div></li>`).join("")}</ul><p class="mini muted">Every client whose filings name them, most filings first. The fee went to the firm. From the federal lobbying registry, which starts in 1999.</p></details>`;
+}
+
 function profile(r, c) {
   const s = c.score, m = c.money || {}, b = band(s.overall);
   const T = rows => `<table class="t">${rows.map(t => `<tr><td>${esc(t[0])}${t[2] ? `<div class="mini muted">${esc(t[2])}</div>` : ""}</td><td class="r">${usd(+t[1])}</td></tr>`).join("")}</table>`;
   let h = (c.photo ? `<img class="pphoto" src="${esc(PHOTO(c))}" alt="${esc(c.name)}">` : "") + `<div class="big bg-${b}" style="margin-bottom:10px"><div class="num">${s.overall ?? "—"}</div><div><div class="word">${WORD[b]} · ${esc(r.short)}</div><div class="hint">${partyName(c.party)}${c.incumbent ? " · Incumbent" : ""}${c.rank ? " · ranked #" + c.rank + " of " + r.cands.filter(x => x.rank).length : ""}</div></div></div>` + cardPick(r, c, "wide");
   if (s.before != null) h += `<p class="mini muted" style="margin:0 0 10px">Meters average ${s.before}. The entries under Cases, complaints &amp; controversies moved it to ${s.overall}.</p>`;
   h += `<div class="panel">${meter("🏠", "Local", s.local)}<div class="mini muted" style="margin:0 0 10px">${esc(s.local ? s.local.label : s.why)}</div>
-    ${meter("🗽", "Country first", s.foreign)}<div class="mini muted" style="margin:0 0 10px">${s.foreign.reasons.length ? s.foreign.reasons.map(x => `−${x.pts}: ${esc(x.text)}${link(x.url)}`).join("<br>") : esc(s.foreign.note || "Nothing found that lowers this.")}</div>
+    ${meter("🗽", "Country first", s.foreign)}<div class="mini muted" style="margin:0 0 10px">${s.foreign.reasons.length ? s.foreign.reasons.map(x => `−${x.pts}: ${esc(x.text)}${link(x.url)}`).join("<br>") : esc(foreignNone(c, "Nothing found that lowers this."))}</div>
     ${meter("💵", "Independent", s.indep)}<div class="mini muted" style="margin:0 0 10px">${s.indep ? esc(s.indep.label) + ": " + s.indep.parts.map(esc).join("; ") + "." : esc(s.why)}</div>
     ${s.land ? meter("🌾", "Protects land", s.land) + `<div class="mini muted">${esc(s.land.label)}.</div>` : ""}</div>`;
   if (c.roots || c.land_positions) h += `<div class="panel">${c.roots ? `<h4>🌴 Roots: ${c.roots.v}/100</h4><p class="mini" style="margin:0 0 8px">${esc(c.roots.summary)}${(c.roots.urls || []).slice(0, 2).map((u, k) => link(u, "source " + (k + 1))).join("")}</p>` : ""}${(c.land_positions || []).length ? `<h4>🌾 On land & data centers</h4><ul class="vl">${c.land_positions.map(x => `<li class="vr"><span class="vp ${x.stance > 0 ? "yea" : "nay"}">${x.stance > 0 ? "Protects" : "Develops"}</span><span>${esc(x.quote_or_summary || "")}${x.date ? ` <span class="mini muted">${esc(x.date)}</span>` : ""}${link(x.url)}</span></li>`).join("")}</ul>` : ""}</div>`;
@@ -1054,6 +1067,7 @@ function profile(r, c) {
   if (m.note) mh += `<p class="mini muted" style="margin-top:10px">${esc(m.note)}</p>`;
   if (m.source) mh += `<p class="mini muted">${esc(m.source)}${link(m.source_url)}</p>`;
   h += `<details open><summary>💵 Money</summary>${mh}</details>` + moneyHistory(c.money_history);
+  h += lobbying(c.lobbying);
   h += list("💬 Money in the news", c.money_notes, li);
   h += list("⚠ Cases, complaints & controversies", c.controversies, x => `<li>${stTag(x)}${esc(x.text)}${link(x.url)}</li>`);
   h += list("🗽 Foreign ties", c.foreign_ties, li);

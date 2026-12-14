@@ -1,0 +1,297 @@
+{
+ "james-pericola": {
+  "from": 2001,
+  "to": 2024,
+  "firms": [
+   "Seward Square Group",
+   "Hall & Associates",
+   "Holcim (US)"
+  ],
+  "clients": [
+   {
+    "n": "Rite Aid",
+    "y": [
+     2013,
+     2024
+    ],
+    "i": [
+     "Health Issues",
+     "Medicare/Medicaid",
+     "Pharmacy"
+    ],
+    "f": 49,
+    "u": "https://lda.gov/filings/public/filing/090d5a50-d0b9-4337-9056-ba14ccec9471/print/"
+   },
+   {
+    "n": "Holcim (US), cement",
+    "y": [
+     2007,
+     2011
+    ],
+    "i": [
+     "Clean Air and Water",
+     "Roads/Highway",
+     "Railroads"
+    ],
+    "f": 17,
+    "u": "https://lda.gov/filings/public/filing/a18e4477-1252-4177-93b6-ea5eaf465b80/print/",
+    "x": "owned by Holcim of Switzerland"
+   },
+   {
+    "n": "Volusia County, Florida",
+    "y": [
+     2015,
+     2018
+    ],
+    "i": [
+     "Railroads",
+     "Transportation",
+     "Clean Air and Water"
+    ],
+    "f": 14,
+    "u": "https://lda.gov/filings/public/filing/b5a38620-aec3-4dae-9423-a6e7cef3be48/print/"
+   },
+   {
+    "n": "BlueCross BlueShield of Tennessee",
+    "y": [
+     2003,
+     2007
+    ],
+    "i": [
+     "Aviation/Airlines/Airports",
+     "Transportation",
+     "Disaster Planning/Emergencies"
+    ],
+    "f": 14,
+    "u": "https://lda.gov/filings/public/filing/c3d54049-fde8-4641-97c6-4ec401904209/print/"
+   },
+   {
+    "n": "Pacific World History Institute",
+    "y": [
+     2003,
+     2007
+    ],
+    "i": [
+     "Energy/Nuclear",
+     "Transportation",
+     "Waste"
+    ],
+    "f": 12,
+    "u": "https://lda.gov/filings/public/filing/4ac76ef5-c32b-4a70-9502-1f3bd55702c1/print/"
+   },
+   {
+    "n": "American Quarter Horse Association",
+    "y": [
+     2012,
+     2014
+    ],
+    "i": [
+     "Agriculture",
+     "Trade",
+     "Budget/Appropriations"
+    ],
+    "f": 10,
+    "u": "https://lda.gov/filings/public/filing/d17bb1e0-3f39-48a5-aa5d-ec5898a4d00d/print/"
+   },
+   {
+    "n": "Crooked Arrows",
+    "y": [
+     2010,
+     2013
+    ],
+    "i": [
+     "Indian/Native American Affairs",
+     "Arts/Entertainment",
+     "Health Issues"
+    ],
+    "f": 10,
+    "u": "https://lda.gov/filings/public/filing/701496e0-2619-45df-ac4d-e7a730791b73/print/"
+   },
+   {
+    "n": "City of Santa Monica, California",
+    "y": [
+     2004,
+     2007
+    ],
+    "i": [
+     "Roads/Highway",
+     "Transportation"
+    ],
+    "f": 10,
+    "u": "https://lda.gov/filings/public/filing/eae422ae-81e8-43ea-a74f-c7b0603c2e55/print/"
+   },
+   {
+    "n": "Batten and Associates",
+    "y": [
+     2004,
+     2007
+    ],
+    "i": [
+     "Transportation",
+     "Energy/Nuclear",
+     "Fuel/Gas/Oil"
+    ],
+    "f": 9,
+    "u": "https://lda.gov/filings/public/filing/177edff6-e921-423e-bb3c-a09edf82e3b2/print/"
+   },
+   {
+    "n": "War Birds",
+    "y": [
+     2010,
+     2011
+    ],
+    "i": [
+     "Aviation/Airlines/Airports",
+     "Arts/Entertainment"
+    ],
+    "f": 7,
+    "u": "https://lda.gov/filings/public/filing/3a0a02ae-d5c9-4ce5-a816-da08e314e432/print/"
+   },
+   {
+    "n": "Porsche",
+    "y": [
+     2001,
+     2006
+    ],
+    "i": [
+     "Transportation",
+     "Automotive Industry",
+     "Energy/Nuclear"
+    ],
+    "f": 6,
+    "u": "https://lda.gov/filings/public/filing/51ab4507-c938-4087-aa71-86b786708735/print/",
+    "x": "German carmaker"
+   },
+   {
+    "n": "Republic Parking",
+    "y": [
+     2001,
+     2011
+    ],
+    "i": [
+     "Economics/Economic Development",
+     "Aviation/Airlines/Airports",
+     "Real Estate/Land Use/Conservation"
+    ],
+    "f": 5,
+    "u": "https://lda.gov/filings/public/filing/1d71d4df-3246-4a9d-b315-9e895dcac2d2/print/"
+   },
+   {
+    "n": "PodestaMattoon",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Transportation",
+     "Energy/Nuclear"
+    ],
+    "f": 5,
+    "u": "https://lda.gov/filings/public/filing/3e148de7-653f-4303-979e-c37e499778d8/print/"
+   },
+   {
+    "n": "Independent Pilots Association",
+    "y": [
+     2006,
+     2006
+    ],
+    "i": [
+     "Aviation/Airlines/Airports",
+     "Labor Issues/Antitrust/Workplace"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/93d243c8-acd4-4d68-912c-d0949b9039c0/print/"
+   },
+   {
+    "n": "Kenyon International Emergency Services",
+    "y": [
+     2006,
+     2006
+    ],
+    "i": [
+     "Disaster Planning/Emergencies"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/f1634fac-262f-40ab-a91b-5fa87596c020/print/"
+   },
+   {
+    "n": "1Health",
+    "y": [
+     2021,
+     2021
+    ],
+    "i": [
+     "Health Issues"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/6cdfbb59-376f-443e-be74-cc5d2c7bb000/print/"
+   },
+   {
+    "n": "National Rural Electric Cooperative Association",
+    "y": [
+     2012,
+     2012
+    ],
+    "i": [
+     "Budget/Appropriations"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/1b603468-278a-48cc-a429-1fd5a83a228b/print/"
+   },
+   {
+    "n": "Fluro Water",
+    "y": [
+     2011,
+     2011
+    ],
+    "i": [
+     "Beverage Industry",
+     "Health Issues",
+     "Medical/Disease Research/Clinical Labs"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/95fa0022-75f3-4f27-b20b-fe9b0329a6cd/print/"
+   },
+   {
+    "n": "Trend Analytics",
+    "y": [
+     2010,
+     2010
+    ],
+    "i": [
+     "Computer Industry",
+     "Defense"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/1570af1c-5c14-449f-9710-e2a06a366943/print/"
+   },
+   {
+    "n": "O'Neill & Associates",
+    "y": [
+     2006,
+     2006
+    ],
+    "i": [
+     "Transportation",
+     "Aviation/Airlines/Airports"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/e91b0f21-55d7-4e6c-bf74-961d84109d08/print/"
+   },
+   {
+    "n": "Maximus",
+    "y": [
+     2001,
+     2001
+    ],
+    "i": [
+     "Transportation",
+     "Budget/Appropriations",
+     "Aviation/Airlines/Airports"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/34ee849e-8ae3-4a60-82db-a7daa89905c1/print/"
+   }
+  ]
+ }
+}

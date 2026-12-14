@@ -1,0 +1,590 @@
+{
+ "michael-whatley": {
+  "from": 2005,
+  "to": 2015,
+  "firms": [
+   "Patriot Group",
+   "Nossaman",
+   "Consumer Energy Alliance",
+   "HBW Resources"
+  ],
+  "clients": [
+   {
+    "n": "Consumer Energy Alliance",
+    "y": [
+     2009,
+     2015
+    ],
+    "i": [
+     "Fuel/Gas/Oil",
+     "Energy/Nuclear",
+     "Environment/Superfund"
+    ],
+    "f": 33,
+    "u": "https://lda.gov/filings/public/filing/7b0c8bb9-a9d9-4bad-a49b-b058cdd11366/print/"
+   },
+   {
+    "n": "SOS Global Express",
+    "y": [
+     2009,
+     2015
+    ],
+    "i": [
+     "Homeland Security",
+     "Aviation/Airlines/Airports"
+    ],
+    "f": 24,
+    "u": "https://lda.gov/filings/public/filing/fe23aa0d-d4e4-421a-a5d8-55cc2c616beb/print/"
+   },
+   {
+    "n": "Center for North American Energy Security",
+    "y": [
+     2009,
+     2011
+    ],
+    "i": [
+     "Fuel/Gas/Oil",
+     "Energy/Nuclear",
+     "Environment/Superfund"
+    ],
+    "f": 11,
+    "u": "https://lda.gov/filings/public/filing/d0a9d640-24f4-407f-a686-51cd74383f47/print/"
+   },
+   {
+    "n": "Skylink Systems",
+    "y": [
+     2005,
+     2006
+    ],
+    "i": [
+     "Homeland Security",
+     "Transportation",
+     "Budget/Appropriations"
+    ],
+    "f": 9,
+    "u": "https://lda.gov/filings/public/filing/4192cc46-a439-433f-8dd0-6e72d714cfbc/print/"
+   },
+   {
+    "n": "BWX Technologies (Babcock & Wilcox)",
+    "y": [
+     2013,
+     2015
+    ],
+    "i": [
+     "Energy/Nuclear"
+    ],
+    "f": 6,
+    "u": "https://lda.gov/filings/public/filing/c5d170fb-a535-48c6-833d-bff41ccc2949/print/"
+   },
+   {
+    "n": "Virginia Manufacturers Association",
+    "y": [
+     2011,
+     2011
+    ],
+    "i": [
+     "Environment/Superfund"
+    ],
+    "f": 5,
+    "u": "https://lda.gov/filings/public/filing/ab901ca4-5fd4-4b4d-8f57-efbf31f88068/print/"
+   },
+   {
+    "n": "Emergency Filtration Products",
+    "y": [
+     2006,
+     2007
+    ],
+    "i": [
+     "Disaster Planning/Emergencies",
+     "Defense"
+    ],
+    "f": 5,
+    "u": "https://lda.gov/filings/public/filing/df83c740-acd8-4399-a286-b462f29e8c53/print/"
+   },
+   {
+    "n": "International Orphan Resource Center",
+    "y": [
+     2006,
+     2007
+    ],
+    "i": [
+     "Foreign Relations",
+     "Budget/Appropriations",
+     "Family issues/Abortion/Adoption"
+    ],
+    "f": 4,
+    "u": "https://lda.gov/filings/public/filing/13bed0fe-bc17-48e3-a710-b48119a7ea12/print/"
+   },
+   {
+    "n": "ALM Blue Flame",
+    "y": [
+     2006,
+     2006
+    ],
+    "i": [
+     "Defense",
+     "Aviation/Airlines/Airports"
+    ],
+    "f": 4,
+    "u": "https://lda.gov/filings/public/filing/1bb0d31b-8075-44eb-b006-cc917387acd7/print/"
+   },
+   {
+    "n": "Colorado Farm Bureau",
+    "y": [
+     2007,
+     2007
+    ],
+    "i": [
+     "Environment/Superfund",
+     "Energy/Nuclear"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/37303476-452c-48b9-9955-2189b2f08b89/print/"
+   },
+   {
+    "n": "ExxonMobil",
+    "y": [
+     2006,
+     2007
+    ],
+    "i": [
+     "Environment/Superfund"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/947ed0be-356b-4248-b97d-8baae66566ec/print/"
+   },
+   {
+    "n": "ICVN",
+    "y": [
+     2007,
+     2007
+    ],
+    "i": [
+     "Law Enforcement/Crime/Criminal Justice",
+     "Banking"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/120f6f7b-5e44-4dc3-8918-649df714bae7/print/"
+   },
+   {
+    "n": "Lockheed Martin",
+    "y": [
+     2006,
+     2007
+    ],
+    "i": [
+     "Environment/Superfund"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/8001d8b1-3c06-4bbd-9e66-6b705a7bcbda/print/"
+   },
+   {
+    "n": "Syntroleum (through JC Watts Companies)",
+    "y": [
+     2007,
+     2007
+    ],
+    "i": [
+     "Agriculture",
+     "Taxation/Internal Revenue Code",
+     "Energy/Nuclear"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/f513a110-0015-4f28-b531-d4c249d8ab8a/print/"
+   },
+   {
+    "n": "Vestara",
+    "y": [
+     2007,
+     2007
+    ],
+    "i": [
+     "Environment/Superfund",
+     "Medical/Disease Research/Clinical Labs",
+     "Marine/Maritime/Boating/Fisheries"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/ee8ee2ea-22d3-4963-b33e-2fe94b109984/print/"
+   },
+   {
+    "n": "North Carolina State Ports Authority",
+    "y": [
+     2006,
+     2006
+    ],
+    "i": [
+     "Roads/Highway",
+     "Marine/Maritime/Boating/Fisheries",
+     "Environment/Superfund"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/a8c8bf72-8e13-4e0b-bcb0-da4a7083fa41/print/"
+   },
+   {
+    "n": "Sakhr Software USA",
+    "y": [
+     2006,
+     2006
+    ],
+    "i": [
+     "Defense"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/d5a4230e-346c-4615-a6c3-dfa1fbd712e4/print/"
+   },
+   {
+    "n": "The Exploration Company",
+    "y": [
+     2005,
+     2006
+    ],
+    "i": [
+     "Energy/Nuclear"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/6b55248d-a238-4d68-bb60-0e2683b4a20b/print/"
+   },
+   {
+    "n": "Two Rivers Recycling",
+    "y": [
+     2006,
+     2006
+    ],
+    "i": [
+     "Government Issues",
+     "Defense",
+     "Waste"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/313113cf-a877-4679-bf75-bae14432b579/print/"
+   },
+   {
+    "n": "Allegheny Energy",
+    "y": [
+     2005,
+     2005
+    ],
+    "i": [
+     "Clean Air and Water",
+     "Environment/Superfund",
+     "Energy/Nuclear"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/3f31415a-8c0b-491e-9b49-ddd22bae563c/print/"
+   },
+   {
+    "n": "American Electric Power",
+    "y": [
+     2005,
+     2005
+    ],
+    "i": [
+     "Clean Air and Water",
+     "Environment/Superfund",
+     "Energy/Nuclear"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/e2719819-48f2-46fd-bd0a-02abcf5ed514/print/"
+   },
+   {
+    "n": "Broin Companies",
+    "y": [
+     2005,
+     2005
+    ],
+    "i": [
+     "Clean Air and Water",
+     "Agriculture",
+     "Energy/Nuclear"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/0c015fd9-4c62-4320-a1f6-b1a9638b09bc/print/"
+   },
+   {
+    "n": "Cinergy",
+    "y": [
+     2005,
+     2005
+    ],
+    "i": [
+     "Clean Air and Water",
+     "Environment/Superfund",
+     "Energy/Nuclear"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/7efa91b8-0084-4e55-9ac1-590db7e2e3bb/print/"
+   },
+   {
+    "n": "DTE Energy",
+    "y": [
+     2005,
+     2005
+    ],
+    "i": [
+     "Clean Air and Water",
+     "Environment/Superfund",
+     "Energy/Nuclear"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/84239749-b3c9-4028-9811-131bc3c13430/print/"
+   },
+   {
+    "n": "O'Connor & Hannan",
+    "y": [
+     2005,
+     2005
+    ],
+    "i": [
+     "Energy/Nuclear",
+     "Budget/Appropriations"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/4155f95f-56ba-4aed-a18b-a1e509d7c260/print/"
+   },
+   {
+    "n": "PPL",
+    "y": [
+     2005,
+     2005
+    ],
+    "i": [
+     "Clean Air and Water",
+     "Environment/Superfund",
+     "Energy/Nuclear"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/b2d95215-cba8-48a5-ae7b-63a2ff327811/print/"
+   },
+   {
+    "n": "PacifiCorp",
+    "y": [
+     2005,
+     2005
+    ],
+    "i": [
+     "Clean Air and Water",
+     "Environment/Superfund",
+     "Energy/Nuclear"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/6c086a33-e99d-4448-81dc-bd75e07aabab/print/"
+   },
+   {
+    "n": "Wisconsin Energy",
+    "y": [
+     2005,
+     2005
+    ],
+    "i": [
+     "Clean Air and Water",
+     "Environment/Superfund",
+     "Energy/Nuclear"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/447c7fb2-4924-48c9-9999-d8eeeaeed7f3/print/"
+   },
+   {
+    "n": "Xcel Energy",
+    "y": [
+     2005,
+     2005
+    ],
+    "i": [
+     "Clean Air and Water",
+     "Environment/Superfund",
+     "Energy/Nuclear"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/6f7a0074-f878-4185-a6e0-af97b1cd0b40/print/"
+   },
+   {
+    "n": "American Public Transportation Association",
+    "y": [
+     2007,
+     2007
+    ],
+    "i": [
+     "Railroads",
+     "Urban Development/Municipalities",
+     "Transportation"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/8117994f-deef-4dee-aaa8-9e5dba74a6b3/print/"
+   },
+   {
+    "n": "ENSCO",
+    "y": [
+     2006,
+     2007
+    ],
+    "i": [
+     "Transportation",
+     "Aerospace",
+     "Aviation/Airlines/Airports"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/2828c323-3db4-467b-8de9-5894882af846/print/"
+   },
+   {
+    "n": "Freeport-McMoRan",
+    "y": [
+     2006,
+     2007
+    ],
+    "i": [
+     "Environment/Superfund"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/b1389a51-5b6b-4be1-b299-8dc4078f79de/print/"
+   },
+   {
+    "n": "General Electric",
+    "y": [
+     2006,
+     2007
+    ],
+    "i": [
+     "Environment/Superfund"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/f6fb02d1-72e1-48b8-86e1-fb0f9510f2f7/print/"
+   },
+   {
+    "n": "Lexi Energy",
+    "y": [
+     2006,
+     2006
+    ],
+    "i": [
+     "Fuel/Gas/Oil"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/49a93175-a75e-404b-85fb-480c29c0bd9a/print/"
+   },
+   {
+    "n": "International Window Film Association - Manufacturers Committee",
+    "y": [
+     2009,
+     2009
+    ],
+    "i": [
+     "Taxation/Internal Revenue Code",
+     "Environment/Superfund",
+     "Energy/Nuclear"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/2aee407e-e9e5-43d9-8939-7d9ceb2c7090/print/"
+   },
+   {
+    "n": "Atlantic Richfield (ARCO)",
+    "y": [
+     2006,
+     2006
+    ],
+    "i": [
+     "Environment/Superfund"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/31560352-5306-4f38-88a0-b82bec163949/print/"
+   },
+   {
+    "n": "General Motors",
+    "y": [
+     2006,
+     2006
+    ],
+    "i": [
+     "Environment/Superfund"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/12e242f7-34e8-4f15-b6d3-526c0fe11e82/print/"
+   },
+   {
+    "n": "Will Interactive",
+    "y": [
+     2006,
+     2006
+    ],
+    "i": [
+     "Foreign Relations",
+     "Budget/Appropriations",
+     "Family issues/Abortion/Adoption"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/f32fa040-5636-42da-9e50-816c94de138b/print/"
+   }
+  ]
+ },
+ "david-rouzer": {
+  "from": 2007,
+  "to": 2008,
+  "firms": [
+   "The Rouzer Company",
+   "Jenkins Hill Consulting"
+  ],
+  "clients": [
+   {
+    "n": "Japan Tobacco International USA",
+    "y": [
+     2007,
+     2008
+    ],
+    "i": [
+     "Tobacco"
+    ],
+    "f": 8,
+    "u": "https://lda.gov/filings/public/filing/550b5c64-1fc3-4c6b-ae39-eeddaafd8682/print/",
+    "x": "owned by Japan Tobacco"
+   },
+   {
+    "n": "King Maker Marketing",
+    "y": [
+     2007,
+     2008
+    ],
+    "i": [
+     "Tobacco"
+    ],
+    "f": 7,
+    "u": "https://lda.gov/filings/public/filing/2f324f16-e365-47e7-94a7-b17e7565750c/print/",
+    "x": "owned by ITC of India"
+   },
+   {
+    "n": "Sherman's 1400 Broadway (Nat Sherman)",
+    "y": [
+     2007,
+     2008
+    ],
+    "i": [
+     "Tobacco"
+    ],
+    "f": 7,
+    "u": "https://lda.gov/filings/public/filing/43bdda28-059f-4900-b5e1-e44f62163cf6/print/"
+   },
+   {
+    "n": "Universal Leaf Tobacco",
+    "y": [
+     2007,
+     2008
+    ],
+    "i": [
+     "Tobacco"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/abfc8fb5-e50c-463b-b94c-3381ba1faae8/print/"
+   },
+   {
+    "n": "Mt. Olive Pickle Company",
+    "y": [
+     2007,
+     2007
+    ],
+    "i": [
+     "Immigration"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/b3a7a570-ea1f-4f92-a232-78c2072cf720/print/"
+   }
+  ]
+ }
+}

@@ -86,7 +86,7 @@ def photo(c):
     f = slug(c["name"]) + "." + ext
     if not (PHOTOS / f).exists():
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "gov-age-ballot/1.0 (tyler@spartanstudios.com)"})
+            req = urllib.request.Request(url, headers={"User-Agent": "gov-age-ballot/1.0 (public data research)"})
             data = urllib.request.urlopen(req, timeout=30).read()
             if len(data) < 1500:
                 return None
@@ -631,6 +631,7 @@ def owner_rules(races):
         for c in r["cands"]:
             R.apply(c, *R.read(inputs, person_file(people[(r["title"], c["name"])])))
             R.history(c, inputs, person_file(people[(r["title"], c["name"])]))
+            R.lobbying(c, inputs, person_file(people[(r["title"], c["name"])]))
         ranked = sorted(r["cands"], key=lambda c: (-(c["score"].get("indep") is not None), -(c["score"]["overall"] if c["score"]["overall"] is not None else -1)))
         for i, c in enumerate(ranked):
             c["rank"] = i + 1 if c["score"]["overall"] is not None else None

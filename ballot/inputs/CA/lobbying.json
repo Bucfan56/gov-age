@@ -1,0 +1,781 @@
+{
+ "doris-matsui": {
+  "from": 1999,
+  "to": 2005,
+  "firms": [
+   "Collier Shannon Scott"
+  ],
+  "clients": [
+   {
+    "n": "Fannie Mae",
+    "y": [
+     1999,
+     2004
+    ],
+    "i": [
+     "Housing"
+    ],
+    "f": 14,
+    "u": "https://lda.gov/filings/public/filing/21032315-1749-4b97-91d0-42d2453682ea/print/"
+   },
+   {
+    "n": "Verizon",
+    "y": [
+     1999,
+     2003
+    ],
+    "i": [
+     "Telecommunications",
+     "Communications/Broadcasting/Radio/TV",
+     "Health Issues"
+    ],
+    "f": 10,
+    "u": "https://lda.gov/filings/public/filing/d448d70d-18f7-4f3e-a0dd-20c95e215c5f/print/"
+   },
+   {
+    "n": "National Association of Convenience Stores",
+    "y": [
+     2002,
+     2005
+    ],
+    "i": [
+     "Taxation/Internal Revenue Code",
+     "Fuel/Gas/Oil",
+     "Small Business"
+    ],
+    "f": 7,
+    "u": "https://lda.gov/filings/public/filing/81187427-83c5-4e2e-8f7e-69f629d24ce7/print/"
+   },
+   {
+    "n": "Plasma Protein Therapeutics Association",
+    "y": [
+     2002,
+     2005
+    ],
+    "i": [
+     "Health Issues",
+     "Trade",
+     "Pharmacy"
+    ],
+    "f": 7,
+    "u": "https://lda.gov/filings/public/filing/18aa544d-8e76-4e2d-a233-7ce338e9bbf1/print/"
+   },
+   {
+    "n": "SC Johnson",
+    "y": [
+     2003,
+     2005
+    ],
+    "i": [
+     "Environment/Superfund",
+     "Consumer Issues/Safety/Products",
+     "Trade"
+    ],
+    "f": 5,
+    "u": "https://lda.gov/filings/public/filing/39bf3019-6b4d-4b3e-adc2-323795d99842/print/"
+   },
+   {
+    "n": "Sound Banking Coalition",
+    "y": [
+     2003,
+     2005
+    ],
+    "i": [
+     "Banking",
+     "Financial Institutions/Investments/Securities"
+    ],
+    "f": 5,
+    "u": "https://lda.gov/filings/public/filing/cea9a3ea-2a9e-4e26-9cbd-9ab207a01259/print/"
+   },
+   {
+    "n": "Pernod Ricard",
+    "y": [
+     2003,
+     2005
+    ],
+    "i": [
+     "Trade",
+     "Copyright/Patent/Trademark"
+    ],
+    "f": 4,
+    "u": "https://lda.gov/filings/public/filing/c4fcc7ad-d65c-482c-9ea6-7a43101f1d3a/print/",
+    "x": "French company"
+   },
+   {
+    "n": "Claria",
+    "y": [
+     2004,
+     2005
+    ],
+    "i": [
+     "Advertising"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/068b4850-5287-4325-9286-e21722f70f32/print/"
+   },
+   {
+    "n": "GC Services",
+    "y": [
+     2002,
+     2005
+    ],
+    "i": [
+     "Financial Institutions/Investments/Securities",
+     "Taxation/Internal Revenue Code"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/c2bd4b00-33b8-49d5-a5dc-1f916cb931c5/print/"
+   },
+   {
+    "n": "MCI",
+    "y": [
+     2004,
+     2005
+    ],
+    "i": [
+     "Telecommunications"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/819449b1-1fc0-42f1-9ef4-bc3a01aa0b40/print/"
+   },
+   {
+    "n": "Military Clothing Components Coalition",
+    "y": [
+     1999,
+     2005
+    ],
+    "i": [
+     "Defense",
+     "Trade",
+     "Law Enforcement/Crime/Criminal Justice"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/c0fb7de5-8f8b-4c38-8406-3bd4e377a2a5/print/"
+   },
+   {
+    "n": "Food Allergy Initiative",
+    "y": [
+     2004,
+     2004
+    ],
+    "i": [
+     "Food Industry"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/4b2c05c6-b545-4873-9449-a0e7ff9e463d/print/"
+   },
+   {
+    "n": "McWane",
+    "y": [
+     2003,
+     2004
+    ],
+    "i": [
+     "Trade",
+     "Manufacturing"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/d66bd4cc-9582-4b91-85ae-25c5de2c6f6f/print/"
+   },
+   {
+    "n": "Fresh Garlic Producer Association",
+    "y": [
+     2002,
+     2003
+    ],
+    "i": [
+     "Trade",
+     "Defense",
+     "Financial Institutions/Investments/Securities"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/861b1130-1e80-476b-9a5d-4ab657ee912f/print/"
+   },
+   {
+    "n": "AdvaMed",
+    "y": [
+     2000,
+     2000
+    ],
+    "i": [
+     "Trade",
+     "Health Issues"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/03957f98-3e82-49a0-bfd3-ff634a052bb3/print/"
+   },
+   {
+    "n": "American Sheep Industry Association",
+    "y": [
+     1999,
+     1999
+    ],
+    "i": [
+     "Trade",
+     "Agriculture"
+    ],
+    "f": 3,
+    "u": "https://lda.gov/filings/public/filing/a3e56c41-fd5e-4f38-9ec3-979e27585cb5/print/"
+   },
+   {
+    "n": "American Iron & Steel Institute",
+    "y": [
+     2002,
+     2005
+    ],
+    "i": [
+     "Environment/Superfund",
+     "Trade",
+     "Law Enforcement/Crime/Criminal Justice"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/8cd8656e-092a-4758-9a1a-3241cdf11d62/print/"
+   },
+   {
+    "n": "Council of Insurance Agents & Brokers",
+    "y": [
+     2002,
+     2005
+    ],
+    "i": [
+     "Insurance",
+     "Financial Institutions/Investments/Securities",
+     "Trade"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/3568ddb6-bf04-45f8-a56d-1a0689fbb242/print/"
+   },
+   {
+    "n": "Fur Commission USA",
+    "y": [
+     2002,
+     2005
+    ],
+    "i": [
+     "Trade",
+     "Defense",
+     "Law Enforcement/Crime/Criminal Justice"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/85f23990-887a-4b19-a05c-dbe4ff1bc9e7/print/"
+   },
+   {
+    "n": "Mittal Steel",
+    "y": [
+     2002,
+     2005
+    ],
+    "i": [
+     "Trade",
+     "Health Issues",
+     "Law Enforcement/Crime/Criminal Justice"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/4c7ec220-2d56-420a-be7e-4e0d8aa1f559/print/"
+   },
+   {
+    "n": "National Association of Insurance & Financial Advisors",
+    "y": [
+     2002,
+     2005
+    ],
+    "i": [
+     "Financial Institutions/Investments/Securities",
+     "Insurance",
+     "Health Issues"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/2ed9e17e-4a54-4d43-a514-3fa2043eb6cb/print/"
+   },
+   {
+    "n": "Tobacco Products Manufacturers Coalition",
+    "y": [
+     2002,
+     2005
+    ],
+    "i": [
+     "Tobacco",
+     "Trade",
+     "Defense"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/2d14ff2c-510b-497e-8e17-dd8f3eb81e74/print/"
+   },
+   {
+    "n": "R-CALF United Stockgrowers of America",
+    "y": [
+     2004,
+     2004
+    ],
+    "i": [
+     "Agriculture"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/9e82d93d-b634-4bf1-8e0e-748bcb1a7522/print/"
+   },
+   {
+    "n": "Lykes Brothers",
+    "y": [
+     2002,
+     2003
+    ],
+    "i": [
+     "Trade"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/d0dd9584-3e19-4a04-93c0-41607fe31fcd/print/"
+   },
+   {
+    "n": "Martek Biosciences",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Food Industry"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/44df8b83-768c-4474-9141-82649e36010e/print/"
+   },
+   {
+    "n": "National Financial Corp.",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Financial Institutions/Investments/Securities"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/ff138f2c-0511-4489-82c9-fc52d7cb2e04/print/"
+   },
+   {
+    "n": "PBM",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Food Industry",
+     "Trade",
+     "Defense"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/f3ddc51a-66b5-4014-9cf3-baccb4a04660/print/"
+   },
+   {
+    "n": "Carfax",
+    "y": [
+     2000,
+     2000
+    ],
+    "i": [
+     "Transportation"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/8d640fdc-5de0-42d8-a041-9034a41e2a47/print/"
+   },
+   {
+    "n": "Coalition Against Australian Leather Subsidies",
+    "y": [
+     1999,
+     2000
+    ],
+    "i": [
+     "Trade",
+     "Defense"
+    ],
+    "f": 2,
+    "u": "https://lda.gov/filings/public/filing/4b0f3fb2-b891-4cf2-9c6f-00d283e91e5b/print/"
+   },
+   {
+    "n": "Outdoor Power Equipment Institute",
+    "y": [
+     2005,
+     2005
+    ],
+    "i": [
+     "Environment/Superfund"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/ee16c274-8736-4204-8dff-5ae17ea4888f/print/"
+   },
+   {
+    "n": "Society of Independent Gasoline Marketers of America",
+    "y": [
+     2005,
+     2005
+    ],
+    "i": [
+     "Energy/Nuclear",
+     "Transportation"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/0c1e4bfa-7645-4bff-b235-7fa05f604cae/print/"
+   },
+   {
+    "n": "American Honey Producers Association",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Trade",
+     "Defense",
+     "Financial Institutions/Investments/Securities"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/7df4ca3a-d5b4-4764-a92d-a2fb1690b2bd/print/"
+   },
+   {
+    "n": "Australian Dairy Corporation",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Trade",
+     "Defense",
+     "Financial Institutions/Investments/Securities"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/6521b281-6d9d-43b9-a02c-30db950b9824/print/"
+   },
+   {
+    "n": "Coalition for Safe Ceramicware",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Trade",
+     "Defense",
+     "Agriculture"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/1b526edc-dfc1-420d-b2cf-fdfacf31b81b/print/"
+   },
+   {
+    "n": "Committee to Preserve American Color Television",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Trade"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/5516158f-09d8-4da1-9f93-4c4c64774c58/print/"
+   },
+   {
+    "n": "Fuelman Group",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Trade",
+     "Fuel/Gas/Oil",
+     "Law Enforcement/Crime/Criminal Justice"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/800f6df8-cd6c-4025-83c1-ad8eeca1c249/print/"
+   },
+   {
+    "n": "Independent Insurance Agents of America",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Trade",
+     "Defense",
+     "Financial Institutions/Investments/Securities"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/4735a0ea-5357-40ab-99e0-75a90efdac01/print/"
+   },
+   {
+    "n": "International Crystal Federation",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Housing",
+     "Food Industry"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/3b84ab5b-4661-41bf-861f-67abb4d66565/print/"
+   },
+   {
+    "n": "Lion Oil",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Financial Institutions/Investments/Securities",
+     "Taxation/Internal Revenue Code",
+     "Defense"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/d1a3bc41-ce16-45b4-8a45-f8406195ab24/print/"
+   },
+   {
+    "n": "Marathon Ashland Petroleum",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Taxation/Internal Revenue Code",
+     "Housing",
+     "Energy/Nuclear"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/bc260078-842a-4d21-9788-09287adc9eff/print/"
+   },
+   {
+    "n": "Maui Pineapple",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Trade",
+     "Defense"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/6e5f94d8-1249-45e9-8173-c2112e8965a5/print/"
+   },
+   {
+    "n": "Military Glove Coalition",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Trade",
+     "Defense",
+     "Law Enforcement/Crime/Criminal Justice"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/d67bf29c-4a44-43ad-8405-c03acf813797/print/"
+   },
+   {
+    "n": "Municipal Castings Fair Trade Council",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Trade",
+     "Defense",
+     "Financial Institutions/Investments/Securities"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/bb70f761-9515-40e0-bba4-a4fbc65a801d/print/"
+   },
+   {
+    "n": "NACCO Industries",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Trade",
+     "Defense"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/baa909b4-235b-41e6-9a83-2cc9a3c8d81f/print/"
+   },
+   {
+    "n": "National Association of Professional Insurance Agents",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Trade",
+     "Defense",
+     "Financial Institutions/Investments/Securities"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/d8d64d17-3028-47cf-a387-63938cda0e06/print/"
+   },
+   {
+    "n": "Neustar",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Trade",
+     "Health Issues",
+     "Defense"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/82a30d8b-daf6-46f4-8993-cd62bf2237e7/print/"
+   },
+   {
+    "n": "Oneida",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Trade",
+     "Defense",
+     "Law Enforcement/Crime/Criminal Justice"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/cdc33979-c8ed-40de-89fb-1b525ccc2057/print/"
+   },
+   {
+    "n": "Petróleos de Venezuela",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Defense",
+     "Trade",
+     "Energy/Nuclear"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/850d7b57-1757-4e70-9fde-ac73313ae959/print/",
+    "x": "Venezuela's state oil company"
+   },
+   {
+    "n": "Pharmacia",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Taxation/Internal Revenue Code",
+     "Housing",
+     "Energy/Nuclear"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/706e3266-6142-4e23-810f-931ab640e111/print/"
+   },
+   {
+    "n": "RES North America",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Housing",
+     "Energy/Nuclear",
+     "Food Industry"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/691d739a-0d3d-45fe-ae77-bf89b7c12ab5/print/"
+   },
+   {
+    "n": "Reckitt Benckiser Pharmaceuticals",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Trade",
+     "Fuel/Gas/Oil",
+     "Law Enforcement/Crime/Criminal Justice"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/b3d23fcb-8f4f-4f8e-ba0b-9e81a6c38db3/print/"
+   },
+   {
+    "n": "Toolex USA",
+    "y": [
+     2002,
+     2002
+    ],
+    "i": [
+     "Trade",
+     "Defense"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/5e3709c2-f1cb-4df3-b804-df4464ea8cc4/print/"
+   },
+   {
+    "n": "Budget Rent A Car",
+    "y": [
+     2001,
+     2001
+    ],
+    "i": [
+     "Travel/Tourism",
+     "Taxation/Internal Revenue Code"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/797c1d34-24ca-4149-88a1-437450f942c1/print/"
+   },
+   {
+    "n": "CCPI / Valley Foods",
+    "y": [
+     2001,
+     2001
+    ],
+    "i": [
+     "Trade"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/ac32545d-0790-4926-907c-4bbd267c578f/print/"
+   },
+   {
+    "n": "Dollar Thrifty Automotive Group",
+    "y": [
+     2001,
+     2001
+    ],
+    "i": [
+     "Taxation/Internal Revenue Code",
+     "Travel/Tourism"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/342d7eb0-7da0-45c0-bd65-ffc91d4b9758/print/"
+   },
+   {
+    "n": "Hershey Foods",
+    "y": [
+     2001,
+     2001
+    ],
+    "i": [
+     "Trade"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/6b129186-d6f6-42ea-afeb-3f7e1fa2c5bf/print/"
+   },
+   {
+    "n": "Planar Systems",
+    "y": [
+     2000,
+     2000
+    ],
+    "i": [
+     "Defense"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/31bee118-0c29-4a15-bdcb-421cbfb64d89/print/"
+   },
+   {
+    "n": "American Flange Producers Marking Coalition",
+    "y": [
+     1999,
+     1999
+    ],
+    "i": [
+     "Trade"
+    ],
+    "f": 1,
+    "u": "https://lda.gov/filings/public/filing/9a935147-8dd3-4dcc-8124-e341d2d02a53/print/"
+   }
+  ]
+ }
+}
